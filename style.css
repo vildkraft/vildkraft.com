@@ -94,3 +94,7 @@ footer .inner { max-width: 1040px; margin: 0 auto; padding: 24px; display: flex;
   .top nav { gap: 14px; }
   .brand span { display: none; }
 }
+
+/* GameBI-sidan */
+.gamebi a { color: #7aa6ff; }
+.gamebi .eyebrow { color: #7aa6ff; }
