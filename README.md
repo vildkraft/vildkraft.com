@@ -3,7 +3,12 @@
 Statisk webbplats för Vildkraft, publicerad med GitHub Pages på vildkraft.com.
 
 - `/` startsida
-- `/origo/` Origo: produkt, support och `privacy.html` (integritetspolicy, länkas från appen och App Store Connect)
+- `/origo/` Origo: produktsida
+- `/origo/support.html` support och FAQ (Support URL i App Store Connect)
+- `/origo/privacy.html` integritetspolicy (appen + Privacy Policy URL i App Store Connect)
+- `/origo/terms.html` användarvillkor och prenumerationsvillkor (hänvisar till Apples standard-EULA)
+
+Sajten är på engelska; Origos support, integritet och villkor har även en svensk del.
 - `/gamebi/` GameBI
 
 Ingen byggprocess: ändra HTML/CSS och pusha till `main`.
