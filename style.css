@@ -98,3 +98,5 @@ footer .inner { max-width: 1040px; margin: 0 auto; padding: 24px; display: flex;
 /* GameBI-sidan */
 .gamebi a { color: #7aa6ff; }
 .gamebi .eyebrow { color: #7aa6ff; }
+.section-gap { margin-top: 40px; }
+@media (min-width: 640px) { .cards:has(> .card:only-child) { grid-template-columns: calc(50% - 10px); } }
